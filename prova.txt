@@ -1,0 +1,55 @@
+PARTE 1 - CONCEITOS
+
+1- O que é um banco de dados?
+R- Banco de dados é uma ferramenta que armazena dados, ele guarda pastas, documentos, informações... Tudo em um lugar só
+
+
+2- Qual a diferença de dado e informação?
+R- Dado é algo bruto, declarado, por exemplo: "18" e "Joao". Já a informação é o que envolve esse dado, ou seja, "Joao tem 18 anos de idade".
+
+3- O que é um SGBD? Cite um exemplo.
+R- SGDB é um software que permite criar, manipular e gerenciar um banco de dados. Um exemplo é o software que usamos, o SQL Server.
+
+4- O que é uma chave primária? (PRIMARY KEY)
+R- É um campo que identifica cada registro de uma tabela de forma única, ela não pode receber valores repetidos.
+
+
+PARTE 2 - MODELAGEM
+
+5- Identifique:
+
+a) Entidades: Alunos e Cursos
+
+b) Tipo de relacionamento: Muitos para Muitos
+
+c) Nome da Tabela Intermediária: Alunos_Cursos
+
+
+CREATE TABLE Alunos(
+    Id INT IDENTITY (1,1) PRIMARY KEY,
+	Nome VARCHAR (500) NOT NULL,
+	Idade INT NOT NULL,
+	Cidade VARCHAR(500) NOT NULL
+);
+
+6- SELECT * FROM Alunos
+
+7- INSERT INTO Alunos (Nome, Idade, Cidade) VALUES
+('Carlos', 18, 'Caxias do Sul'),
+
+8- SELECT * FROM Alunos
+
+9- SELECT * FROM Alunos WHERE Idade > 18
+
+
+PARTE 4 Consultas
+
+10- SELECT Clientes.Nome, Pedidos.Valor FROM Clientes INNER JOIN Pedidos ON Clientes.Id = Pedidos.IdCliente
+
+11- INNER JOIN retorna apenas os registros que correspondem as duas tabelas
+LEFT JOIN retorna os registros da tabela da esquerda.
+
+
+PARTE 5 DESAFIO
+
+12- UPDATE Alunos SET Cidade = 'Porto Alegre' WHERE Nome = 'Carlos';
